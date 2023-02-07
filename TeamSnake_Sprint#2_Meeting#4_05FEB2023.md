@@ -1,0 +1,1 @@
+The team met to discuss the tutorial presentation. Work for Sprint 2 was split up between members.
