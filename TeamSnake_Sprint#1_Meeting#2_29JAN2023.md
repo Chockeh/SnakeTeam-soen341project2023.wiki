@@ -1,0 +1,1 @@
+The team met online on Discord. We discussed the goal of the web app, the team member roles, and the technologies we will use. Briefly discussed a fourth user story.
