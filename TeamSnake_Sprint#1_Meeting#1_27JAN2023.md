@@ -1,0 +1,1 @@
+Aimée, Sisahga and I (Kevin) met in person for the first time. We decided on a team name and created a Discord server to communicate remotely. The GitHub distro was created.
