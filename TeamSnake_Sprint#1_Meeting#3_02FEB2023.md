@@ -1,0 +1,1 @@
+Nour and Azal joined the team. Updated README. We implemented four user stories with task breakdowns. We created user stories for the next sprint.
