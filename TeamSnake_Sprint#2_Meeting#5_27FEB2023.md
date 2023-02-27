@@ -1,0 +1,1 @@
+Sisahgah demoed functionality for the signup/and login process. Tasks were divided for the completion of Sprint 2. A meeting is scheduled for 28 FEB 2023 to upload files before the Sprint 2 deadline. 
