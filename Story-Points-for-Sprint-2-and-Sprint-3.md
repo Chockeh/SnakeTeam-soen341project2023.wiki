@@ -1,6 +1,6 @@
 
 **Story point 1**
-* "Creating a job posting" because it is the baseline story due to its simplicity.
+* "Creating and browse job postings" because it is the baseline story due to its simplicity.
 * "Student applies for job postings" because the "create a job posting" feature is already implemented.
 * "Employer selects students as candidates" because the "create a job posting" feature is already implemented.
 
