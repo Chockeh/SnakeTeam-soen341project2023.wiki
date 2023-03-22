@@ -1,0 +1,1 @@
+We finished Sprint 2 and met and presented our work to the TA.
