@@ -1,0 +1,1 @@
+Met to wrap up deliverables for Sprint 3. Planned which extra feature to implement for Sprint 4, which is "Profile completion rating". 
